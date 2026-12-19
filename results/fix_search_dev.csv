@@ -1,0 +1,8 @@
+config,accuracy,recovery,fragmentation,false_track_frac,loc_recall
+"baseline (max_disp 5, nms 4)",0.961,0.962,1.198,0.0,0.893
+max_disp 4,0.965,0.967,1.247,0.0,0.893
+max_disp 3,0.974,0.974,1.277,0.0,0.893
+max_disp 2.5,0.975,0.978,1.32,0.0,0.893
+nms 3,0.971,0.97,1.175,0.0,0.913
+nms 2,0.975,0.982,1.167,0.0,0.925
+max_disp 3 + nms 3,0.977,0.98,1.208,0.0,0.913

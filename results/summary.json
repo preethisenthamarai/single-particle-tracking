@@ -1,0 +1,39 @@
+{
+  "frames": 60,
+  "detections": 962,
+  "tracks": 32,
+  "analysed_tracks": 32,
+  "settings": {
+    "nms": 2,
+    "max_disp": 3.0,
+    "max_gap": 2,
+    "refine": "gaussian"
+  },
+  "diffusive": {
+    "n": 13,
+    "median_D_um2_s": 0.011016207703558795,
+    "median_speed_um_s": 0.09974231278875853
+  },
+  "directed": {
+    "n": 19,
+    "median_D_um2_s": 0.14654994797755477,
+    "median_speed_um_s": 1.0053339933750707
+  },
+  "validation": {
+    "n_tracks": 32,
+    "n_matched": 32,
+    "accuracy": 0.9375,
+    "recovery": 0.9666666666666667,
+    "fragmentation": 1.103448275862069,
+    "false_track_frac": 0.0,
+    "impure_frac": 0.1875,
+    "n_correct": 30,
+    "median_px": 0.06443187420014793,
+    "rmse_px": 0.3837546743409552,
+    "outlier_frac": 0.05368421052631579,
+    "recall": 0.9214354995150339,
+    "false_pos": 0.012474012474012475
+  },
+  "true_D_um2_s": 0.01,
+  "true_speed_um_s": 1.0
+}

@@ -1,0 +1,6 @@
+step,accuracy,accuracy_sd,paired_acc_change,paired_acc_change_se,recovery,fragmentation
+baseline,0.962,0.037,,,0.972,1.173
++ nms 2,0.962,0.033,-0.001,0.008,0.987,1.133
++ max_disp 3,0.962,0.031,0.001,0.003,0.988,1.151
++ gap closing (max_gap 2),0.956,0.03,-0.006,0.005,0.985,1.109
++ Gaussian-fit localisation,0.959,0.026,0.003,0.007,0.988,1.117

@@ -1,0 +1,7 @@
+numpy
+scipy
+pandas
+matplotlib
+pytest
+# optional, for reading your own TIFF movies:
+tifffile
